@@ -1,0 +1,144 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #0d1b2a; /* Dark navy backdrop */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 20px 0;
+    color: #00aaff; /* Neon blue for title */
+    text-shadow: 0 0 10px #00aaff, 0 0 20px #00aaff;
+}
+
+/* Canvas Styles */
+canvas {
+    display: block;
+    margin: 20px 0;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    max-width: 90%;
+    height: auto;
+}
+
+/* Controls Wrapper */
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    padding: 20px;
+    background-color: #1b263b; /* Slightly lighter dark blue */
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    z-index: 10;
+}
+
+/* Individual Control Styles */
+.control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.control label {
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    color: #ffffff;
+    text-shadow: 0 0 5px #ffffff;
+}
+
+.control input[type="range"] {
+    width: 200px;
+    background: #415a77; /* Subtle futuristic blue */
+    border: none;
+    border-radius: 4px;
+    appearance: none;
+    transition: background-color 0.3s;
+}
+
+.control input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: #00ffff; /* Cyan thumb */
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 5px #00ffff;
+    transition: transform 0.2s;
+}
+
+.control input[type="range"]:hover::-webkit-slider-thumb {
+    transform: scale(1.2);
+}
+
+.control input[type="range"]::-moz-range-thumb {
+    width: 15px;
+    height: 15px;
+    background: #00ffff; /* Cyan thumb */
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 5px #00ffff;
+}
+
+.control input[type="color"] {
+    width: 50px;
+    height: 30px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.control input[type="color"]:hover {
+    box-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+}
+
+.control button {
+    padding: 10px 20px;
+    background-color: #1b263b;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.control button:hover {
+    background-color: #415a77;
+    transform: scale(1.05);
+}
+
+.control button:active {
+    background-color: #27374e;
+    transform: scale(0.95);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    canvas {
+        width: 100%;
+        height: auto;
+    }
+
+    .controls {
+        padding: 15px;
+    }
+
+    .control input[type="range"] {
+        width: 150px;
+    }
+}
